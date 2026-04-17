@@ -80,4 +80,3 @@ Implementar políticas automatizadas para ciclo de vida dos dados
 Utilizar auto scaling para ajustar recursos conforme demanda
 Aproveitar billing consolidado com AWS Organizations
 Conhecer trade-offs entre custo e performance das diferentes soluções
-Se quiser um template inicial ou exemplos práticos em Markdown para suas anotações da prova SAA, é só pedir!
